@@ -1,12 +1,11 @@
 ---
 title: "My research in Practice-Oriented Artificial Intelligence"
-author: "A.N. Other (edit at the top of index.qmd)"
+author: "Abby Morris"
 ---
 
-My name is {{< meta author >}} and I am a PhD student at the {{< var cdt-full >}}. 
-This is my professional website where I describe my main research area, ongoing projects, publications, and other AI-related activities. 
+My name is {{< meta author >}} and I am a PhD student at the {{< var cdt-full >}}, focusing on applications within oceanography and climate science.
 
-{{< var todo >}}
+This is my professional website where I describe my main research area, ongoing projects, publications, and other AI-related activities.
 
 ---
 

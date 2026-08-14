@@ -2,7 +2,7 @@ project:
   type: website
 
 website:
-  title: "A.N. Other's academic homepage (edit in _quarto.yml)"
+  title: "Abby Morris"
   navbar:
     left:
       - href: index.qmd
@@ -19,21 +19,21 @@ website:
         text: Blog
   sidebar:
     style: "docked"
-    logo: "./images/user_image.png"
+    logo: "./images/user_image.jpg"
     search: true
     collapse-level: 2
     contents:
       - icon: github
         text: Github
-        url: https://github.com/IntelligentSystemsLaboratory
+        url: https://github.com/abbym-bristol
       - icon: twitter
         text: Twitter
         url: https://twitter.com/Bristol_AI_CDT
       - icon: envelope
         text: "Email"
-        url: mailto:ck22122@bristol.ac.uk
+        url: mailto:abby.morris@bristol.ac.uk
       - text: "Google Scholar"
-        url: https://scholar.google.com/citations?user=<google-scholar-user>
+        url: https://scholar.google.com/citations?user=hLp7d8sAAAAJ&hl=en
       - text: Pro-AI CDT
         url: https://www.bristol.ac.uk/cdt/practice-oriented-ai/
 format:

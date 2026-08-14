@@ -2,5 +2,8 @@
 title: "Summer Research Project" 
 ---
 
-At the end of the Foundation Year I carry out a pilot project for the PhD proper. 
-Mine is about ...
+At the end of the Foundation Year, I carried out a pilot project for the PhD proper. 
+
+The field of oceanography within climate science, pertains to modelling and understanding the world’s oceans and their phenomena. Within this field, Sea Surface Temperature (SST) is a valuable metric to observe as it contributes to 70% of the Paris Agreement’s Climate Target, which is to limit the rise in Surface Temperature to 2°C above pre-industrial temperatures. In-situ observational measurements of SST are sparse and unevenly distributed both spatially and temporally, so various methods are required to reconstruct (infill) the SST values in the unmeasured regions, so that planetary-wide trends can be monitored.
+
+My research project is centred around developing reconstruction methods using scientific machine learning. Specifically, this research aims to determine to what extent the addition of historical temporal information into a model will improve its reconstruction ability; and whether this ability extends to very high-resolution data that has many turbulent features present. To this end, I am researching how best to evaluate and compare the outputs of a range of methods; to allow me to make scientifically informative interpretations beyond just presenting high-level metrics.

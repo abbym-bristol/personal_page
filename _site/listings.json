@@ -2,8 +2,29 @@
   {
     "listing": "/blog.html",
     "items": [
-      "/posts/post.html",
-      "/posts/another_post.html"
+      "/blogposts/post.html",
+      "/blogposts/another_post.html"
+    ]
+  },
+  {
+    "listing": "/projects.html",
+    "items": [
+      "/projects/summer_project.html",
+      "/projects/research_project.html"
+    ]
+  },
+  {
+    "listing": "/events.html",
+    "items": [
+      "/events/BathML.html",
+      "/events/BIAS25.html"
+    ]
+  },
+  {
+    "listing": "/publications.html",
+    "items": [
+      "/publications/paper2.html",
+      "/publications/paper.html"
     ]
   }
 ]

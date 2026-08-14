@@ -2,19 +2,18 @@
 title: "Research"
 ---
 
-Practice-oriented AI is about bridging the gap between between complex problem domains such as those found in science and research, and AI algorithms and techniques that could be used to solve problems in those domains. 
+Practice-Oriented AI is about bridging the gap between between complex problem domains such as those found in science and research, and AI algorithms and techniques that could be used to solve problems in those domains. 
 
-Within the broad area of practice-oriented AI, my current research interests focus on ...
+Within the broad area of Practice-Oriented AI, my current research interests focus on applications within oceanography and climate science.
 
 ### My current research within the CDT
-
-{{< var todo >}}
+Various methods are required to reconstruct (infill) ocean properties - such as temperature - in unmeasured regions, so that planetary-wide trends can be monitored. My research is currently centred around developing reconstruction methods using scientific machine learning. Specifically, my research aims to determine to what extent the addition of historical temporal and spatial information into a model will improve its reconstruction ability; and whether this ability extends to very high-resolution data that has many turbulent features present.
 
 ### Relevant research I have done previously
 
-{{< var todo >}}
+
 
 ### Research by others I'm building on
 
-{{< var todo >}}
+My summer project research builds upon the work by Williams, Zahn and Kutz on "Sensing with shallow recurrent decoder networks".
 

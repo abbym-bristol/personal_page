@@ -1,0 +1,10 @@
+---
+title: "Bath Machine Learning Summer School 2026"
+---
+
+I attended the Bath Machine Learning Summer School. This was three days of tutorial-style lectures spanning core and emerging topics in machine learning. Designed to help graduate students rapidly build knowledge outside their direct research focus — in a friendly, inclusive environment. The themes of this year's tutorials were:
+
+- ODEs & SDEs in ML
+- Probabilistic & Bayesian Methods
+- Self-Supervised Learning
+- World Models
