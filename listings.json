@@ -7,10 +7,10 @@
     ]
   },
   {
-    "listing": "/events.html",
+    "listing": "/publications.html",
     "items": [
-      "/events/BathML.html",
-      "/events/BIAS25.html"
+      "/publications/schopp2026understanding.html",
+      "/publications/morris2025evaluating.html"
     ]
   },
   {
@@ -21,10 +21,11 @@
     ]
   },
   {
-    "listing": "/publications.html",
+    "listing": "/events.html",
     "items": [
-      "/publications/schopp2026understanding.html",
-      "/publications/morris2025evaluating.html"
+      "/events/BathML.html",
+      "/events/BIAS26.html",
+      "/events/BIAS25.html"
     ]
   }
 ]
