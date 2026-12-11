@@ -7,17 +7,17 @@
     ]
   },
   {
-    "listing": "/projects.html",
-    "items": [
-      "/projects/summer_project.html",
-      "/projects/research_project.html"
-    ]
-  },
-  {
     "listing": "/events.html",
     "items": [
       "/events/BathML.html",
       "/events/BIAS25.html"
+    ]
+  },
+  {
+    "listing": "/projects.html",
+    "items": [
+      "/projects/summer_project.html",
+      "/projects/research_project.html"
     ]
   },
   {
